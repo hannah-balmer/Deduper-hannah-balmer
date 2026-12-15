@@ -66,23 +66,6 @@ def bitwise(flag:int) -> bool:
     
     return forward
     
-'''
-print(uniq_check(76718921, True, "ATCGAACC"))
-print(f_strand)
-print(r_strand)
-
-print(uniq_check(76718921, True, "ATCGAACC"))
-print(f_strand)
-print(r_strand)
-
-print(uniq_check(76718921, False, "ATCGAACC"))
-print(f_strand)
-print(r_strand)
-
-print(uniq_check(76718921, False, "ATCGAACC"))
-print(f_strand)
-print(r_strand)
-'''
 
 def test_bitwise():
     assert bitwise(16) == False
